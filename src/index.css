@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Georgia", serif;
+
+  --color-primary: #1B3022; /* Ink */
+  --color-primary-light: #2A4A30;
+  --color-gold: #B8860B; /* Accent */
+  --color-gold-light: #CBA035;
+  --color-beige: #FDFBF7; /* Paper */
+  --color-beige-dark: #F4F1EA;
+  --color-ink: #1B3022; /* Ink */
+  --color-ink-light: #6B705C; /* Muted */
+  --color-border-light: #E5E1D8;
+  --color-accent-red: #D62828;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-beige);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ink text-white px-4 py-4 uppercase text-xs tracking-[2px] font-semibold hover:bg-primary-light transition-colors duration-300 border-none cursor-pointer text-center block;
+  }
+  .btn-gold {
+    @apply bg-gold text-white px-4 py-4 uppercase text-xs tracking-[2px] font-semibold hover:bg-gold-light transition-colors duration-300 border-none cursor-pointer text-center block;
+  }
+  .btn-outline {
+    @apply border border-ink text-ink px-4 py-4 uppercase text-xs tracking-[2px] font-semibold hover:bg-ink hover:text-white transition-colors duration-300 text-center block;
+  }
+  .btn-outline-white {
+    @apply border border-white text-white px-4 py-4 uppercase text-xs tracking-[2px] font-semibold hover:bg-white hover:text-ink transition-colors duration-300 text-center block;
+  }
+}
